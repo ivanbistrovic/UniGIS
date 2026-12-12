@@ -2,3 +2,5 @@
 
 This project contains a simple Hello World Python Script
 created as a part of learning Git.
+
+1 Line added throug GitHub editor.
